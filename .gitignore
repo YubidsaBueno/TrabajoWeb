@@ -1,0 +1,14 @@
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuración local
+.env
+
+# Carpetas del sistema
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Archivos de prueba
+crear_admin.php
